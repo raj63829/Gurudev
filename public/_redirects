@@ -1,0 +1,22 @@
+# ===============================
+# Old HTML pages → New sections
+# ===============================
+
+/about-us.html        /#about     301
+/services.html        /#services  301
+/contact-us.html     /#contact   301
+
+# ===============================
+# Case sensitivity fixes
+# ===============================
+
+/Home                /           301
+/ABOUT               /#about     301
+/SERVICES            /#services  301
+/CONTACT             /#contact   301
+
+# ===============================
+# SPA fallback (IMPORTANT)
+# ===============================
+
+/*                   /index.html 200
