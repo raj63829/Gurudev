@@ -130,8 +130,8 @@ export default function AboutSection() {
                     <stat.icon className="w-6 h-6 text-amber-400" />
                   </div>
                   <div>
-                    <p className="text-3xl font-black text-white">{stat.value}</p>
-                    <p className="text-sm text-slate-400">{stat.label}</p>
+                    <p className="text-2xl md:text-3xl font-black text-white">{stat.value}</p>
+                    <p className="text-xs md:text-sm text-slate-400">{stat.label}</p>
                   </div>
                 </motion.div>
               ))}
